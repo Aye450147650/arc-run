@@ -1,6 +1,16 @@
 # 更新记录（CHANGELOG）
 
-本文件按版本倒序记录**玩法、联机、发布**三方面的改动。格式参考 Keep a Changelog，版本号遵循语义化版本。
+本文件按版本倒序记录**玩法、联机、发布**三方面的改动。格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循语义化版本。
+
+## [未发布] - 2026-12-18
+
+### 新增（仓库协作）
+
+- `.github/ISSUE_TEMPLATE/bug_report.md`：问题反馈模板（环境、复现步骤、期望与实际结果）
+- `.github/ISSUE_TEMPLATE/feature_request.md`：功能建议模板（想解决的问题、影响范围、是否愿意参与实现）
+- `.github/ISSUE_TEMPLATE/config.yml`：关闭空白 Issue，并给出一条「在线试玩（先确认现象）」入口
+- `.github/pull_request_template.md`：PR 核对清单（自测项、联机字段两端同步、是否更新本文件）
+- README 增加「参与贡献」小节，并把更新记录接到本文件
 
 ## [v1.0.0] - 2026-12-18
 
@@ -17,7 +27,7 @@
 
 ### 修复
 
-- 网页版的域名白名单校验只允许官方域名，导致 GitHub Pages 打开时提示「请使用弧光竞速官方链接打开」；已将 Pages 域名加入白名单
+- 网页版的域名白名单校验只允许官方域名，导致 GitHub Pages 打开时提示「请使用弧光竞速官方链接打开」；已将 `*.github.io` 页面加入白名单
 
 ### 发布物
 
