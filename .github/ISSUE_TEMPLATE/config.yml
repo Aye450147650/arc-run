@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "在线试玩（先确认现象）"
+    url: https://aye450147650.github.io/arc-run/
+    about: 网页版可以直接试玩，先看看问题能否复现，再提 Issue 会更快定位
