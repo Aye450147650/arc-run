@@ -11,6 +11,17 @@
 - `.github/ISSUE_TEMPLATE/config.yml`：关闭空白 Issue，并给出一条「在线试玩（先确认现象）」入口
 - `.github/pull_request_template.md`：PR 核对清单（自测项、联机字段两端同步、是否更新本文件）
 - README 增加「参与贡献」小节，并把更新记录接到本文件
+- `CONTRIBUTING.md`：本地运行方式、代码约束、提 PR 流程
+- `SECURITY.md`：安全问题私下报告的渠道、范围与响应承诺
+- `CODE_OF_CONDUCT.md`：行为准则与不当行为处理方式
+- `docs/PROTOCOL.md`：联机服务端口、环境变量、来源校验、消息字段、超时与周榜存档说明
+- `.github/workflows/ci.yml`：语法检查（`node --check`）、JSON 合法性、必需文件齐全、文档端口与实现一致
+- `.github/dependabot.yml`：Docker 与 GitHub Actions 每周依赖更新
+- `.editorconfig`、`.gitattributes`：换行与编码统一，并把三个生成型大文件标记为 generated
+
+### 修复（文档）
+
+- README 与文档中的联机服务端口由 8787 更正为实际默认值 **5174**（镜像内为 `ARC_PORT=3000`），端口、来源白名单、存档路径统一指向 `docs/PROTOCOL.md`
 
 ## [v1.0.0] - 2026-12-18
 

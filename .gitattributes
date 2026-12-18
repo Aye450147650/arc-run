@@ -1,0 +1,14 @@
+* text=auto
+
+*.js   text eol=lf
+*.mjs  text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+
+*.png  binary
+*.zip  binary
+
+game.js  linguist-generated=true
+index.html linguist-generated=true
+relay.mjs linguist-generated=true
