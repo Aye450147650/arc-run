@@ -1,64 +1,25 @@
-# 弧光竞速 源码许可协议（非商业使用）v1.0
+MIT License
 
-**Arc Run Source-Available Non-Commercial License v1.0**
+Copyright (c) 2026 Aye450147650
 
-版权所有 (c) 2026 Aye450147650（下称「作者」）。保留所有未在本协议中明确授予的权利。
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-本协议适用于本仓库（`Aye450147650/arc-run`）内的全部源码、文档、素材与构建产物（下称「本软件」）。**使用、复制、修改或分发本软件，即表示你接受本协议全部条款。**
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
----
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
-## 一、允许的用途（无需另行申请）
-
-1. 下载、阅读、学习、研究本软件的实现思路；
-2. 在个人设备上运行、试玩，用于个人娱乐；
-3. 修改源码、二次创作，用于个人学习或**非商业**的业余项目；
-4. 非商业地转发、分享本软件或其衍生作品，但必须完整保留本协议全文与作者署名。
-
-## 二、禁止的用途（均属「商业使用」，须事先获得书面授权）
-
-1. 出售、出租、收费下载、付费订阅；
-2. 通过内购、广告、赞助、打赏、会员等任何方式变现；
-3. 更换名称、美术或界面后，上架任何平台（包括但不限于微信小游戏、抖音小游戏、快应用、App Store、Google Play、Steam、itch.io 付费页、各类应用市场）；
-4. 用于商业产品、商业服务，或在企业内部用于商业运营；
-5. 用于付费课程、付费社群、商业培训或商业咨询；
-6. 作为商品、服务的赠品、赠品包或引流工具；
-7. 以本软件为基础提供收费的技术支持、定制开发或托管服务。
-
-## 三、商业授权
-
-任何商业用途必须**事先**取得作者的书面授权。可通过 GitHub 账号 [@Aye450147650](https://github.com/Aye450147650) 联系作者。未取得授权的商业使用，一律视为侵权。
-
-## 四、署名与本协议保留
-
-任何分发、修改或衍生作品，必须同时保留：
-
-- 本协议全文（或指向本协议的有效链接）；
-- 版权声明：`Copyright (c) 2026 Aye450147650`；
-- 原仓库地址：<https://github.com/Aye450147650/arc-run>
-
-## 五、终止
-
-一旦你违反本协议任一条款，本协议授予你的全部权利**立即自动终止**，无需另行通知。你须立刻停止使用本软件，并删除持有的全部副本与衍生作品。作者保留追究法律责任的权利。
-
-## 六、免责
-
-本软件按「现状」提供，不附带任何明示或暗示的担保，包括但不限于适销性、特定用途适用性与不侵权担保。因使用或无法使用本软件造成的任何直接或间接损失，作者不承担责任。
-
-## 七、权利保留与非开源声明
-
-1. 本协议未明示授予的权利，全部由作者保留，包括但不限于「弧光竞速」「Arc Run」名称与标识、商标权、以及一切商业利用权。
-2. **本协议不属于 OSI（Open Source Initiative）认可的开源许可。** 本仓库源码公开（source-available）不等于开源：公开的目的是学习与交流，商业使用仍被明确禁止。
-3. 仓库内内联的 Three.js 依其自身 MIT 许可使用，其版权归 Three.js authors 所有，本协议不改变该部分的许可。
-
----
-
-## English Summary (non-binding)
-
-You may read, study, run, modify and share this software **for non-commercial purposes only**, provided you keep this license, the copyright notice and the original repository link.
-
-You may **not** sell, rent, monetize (ads, in-app purchases, donations, subscriptions), rebrand and publish on any store or mini-game platform, or use it in any commercial product or service. Commercial use requires prior written permission from the author (GitHub [@Aye450147650](https://github.com/Aye450147650)).
-
-This license is **not** an OSI-approved open source license. The source is public for learning only.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS NOT LIABLE FOR ANY DAMAGES ARISING FROM ITS USE.
+-----------------------------------------------------------------
+第三方组件：game.js 与 index.html 内联了 three.js
+Copyright (c) 2010-2023 three.js authors，同样以 MIT 许可证分发。

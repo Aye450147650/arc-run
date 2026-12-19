@@ -1,6 +1,7 @@
 # 弧光竞速（arc-run）
 
-[![许可证：非商业使用](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-%E9%9D%9E%E5%95%86%E4%B8%9A%E4%BD%BF%E7%94%A8-red.svg)](LICENSE)
+[![代码许可：MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
+[![素材与品牌：保留所有权利](https://img.shields.io/badge/assets-No%20Commercial-red.svg)](LICENSE-ASSETS.md)
 [![在线试玩](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%8E%A9-GitHub%20Pages-blue.svg)](https://aye450147650.github.io/arc-run/)
 [![基础检查](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml)
 [![最新版本](https://img.shields.io/badge/release-v1.1.0-orange.svg)](https://github.com/Aye450147650/arc-run/releases)
@@ -13,7 +14,7 @@
 
 ## 项目简介
 
-个人独立维护的**源码公开**项目：源码可以看、可以学、可以自己改着玩，但**不允许商用**（详见文末「许可证」）。核心是一份**零依赖、无构建步骤**的微信小游戏源码：`game.js` 单文件内联 Three.js（约 1.8MB），克隆下来用微信开发者工具导入即可编译运行，不需要 npm install，也不需要打包。
+个人独立维护的开源项目：**代码逻辑采用 MIT 开源**，但**游戏素材与品牌（美术、关卡数据、音效、「弧光竞速 / Arc Run」名称标识）保留所有权利，禁止商业使用**——可以拿代码学、拿代码改、做出你自己的游戏，但不能拿这套画面和这个名字去赚钱或换皮上架（详见文末「许可证」）。核心是一份**零依赖、无构建步骤**的微信小游戏源码：`game.js` 单文件内联 Three.js（约 1.8MB），克隆下来用微信开发者工具导入即可编译运行，不需要 npm install，也不需要打包。
 
 除了小游戏本体，仓库还附带几样可以直接用起来的东西：
 
@@ -55,7 +56,8 @@
 | `Dockerfile` | 中继服务容器镜像（`ARC_PORT=3000`，存档挂 `/data`） |
 | `docs/PROTOCOL.md` | 联机服务说明：端口、环境变量、来源校验、消息字段、超时 |
 | `preview.png` | 试玩截图 |
-| `LICENSE` | 非商业使用许可（学习可用、商用需授权） |
+| `LICENSE` | MIT 许可证：覆盖代码逻辑（含 `relay.mjs` 等） |
+| `LICENSE-ASSETS.md` | 素材与品牌条款：美术、关卡数据、音效、名称标识保留所有权利，禁止商用 |
 | `CHANGELOG.md` | 版本更新记录（按版本倒序，历史记录保留） |
 | `CONTRIBUTING.md` | 怎么提 Issue / PR、本地怎么跑、代码约束 |
 | `SECURITY.md` | 安全问题私下报告方式与范围 |
@@ -96,7 +98,7 @@ docker run -p 3000:3000 -v arcdata:/data arc-run-relay
 
 - [x] v1.0.0：3D 立体互动版、道具系统、周榜中继服务、Pages 在线试玩、发布包
 - [x] v1.1.0：网页试玩页换成 3D 立体互动版，试玩与微信版表现统一
-- [x] 许可证调整：改为「非商业使用许可」，源码继续公开，商用须授权
+- [x] 许可证拆分：代码逻辑 MIT 开源，游戏素材与品牌保留所有权利（禁止商用）
 - [x] 仓库基础设施：Issue / PR 模板、CI 基础检查、依赖更新、联机协议文档、安全与贡献说明
 - [ ] 联机字段的自检脚本：把 `relay.mjs` 与客户端用的字段列表抽出来对比，改一端漏另一端时直接报错
 - [ ] 玩法参数外置：赛道与道具参数从源码里挪成可编辑的配置，减少改数值就要碰 1.8MB 大文件的情况
@@ -112,25 +114,25 @@ docker run -p 3000:3000 -v arcdata:/data arc-run-relay
 - 想要新赛道、新道具、手感调整，用「功能建议」模板提交
 - 提 PR 会自动带出核对清单（自测项、联机字段是否两端同步、是否更新 `CHANGELOG.md`）
 - 安全问题不要开公开 Issue，按 [SECURITY.md](SECURITY.md) 私下报告
-- 提交 PR 即视为你同意该贡献内容按本仓库的[非商业使用许可](LICENSE)发布（即不可被他人商用）
+- 提交 PR 即视为你同意该贡献内容按本仓库的 [MIT 许可证](LICENSE)发布
 
 ## 更新记录
 
 完整版本记录见 [CHANGELOG.md](CHANGELOG.md)，历史版本不会删除。最近几版：
 
-- 2026-12-19 v1.1.0：网页试玩换成 3D 立体互动版；许可证由 MIT 改为非商业使用许可
+- 2026-12-19 v1.1.0：网页试玩换成 3D 立体互动版；许可证拆分为「代码 MIT + 素材与品牌保留（禁止商用）」
 - 2026-12-18 v1.0.0 立体互动版：3D 视角、道具系统、城市赛道、周榜中继服务；补充网页试玩与发布包
 - 2026-12-17 赛事版 / 道具版 / 超载版：赛事节奏、道具与超载模式试验
 - 2026-12-14 首个可玩版本（2D 完整版，当时作为网页试玩的上线版本）
 
 ## 许可证
 
-**非商业使用许可**（Arc Run Source-Available Non-Commercial License v1.0），全文见 [LICENSE](LICENSE)。
+分两层，别混在一起：
 
-一句话：**可以学、可以玩、可以自己改，不能商用。**
+**1）代码 = MIT 开源**，全文见 [LICENSE](LICENSE)。代码逻辑、`relay.mjs` 中继服务、构建与发布脚本都可以自由使用、修改、分发，也可以商用（含售卖基于它的软件），只要保留版权声明与许可声明。这是本项目「开源项目」身份的来源。
 
-- 可以：下载学习、研究实现、个人娱乐、修改与二次创作（非商业）、非商业分享（须保留许可与署名）
-- 不可以：出售 / 收费下载 / 订阅；广告、内购、打赏等任何变现；换皮改名后上架任何平台（微信小游戏、抖音小游戏、App Store、Steam、itch.io 付费页等）；用于商业产品或商业服务；用于付费课程与商业培训
-- 要商用：请先通过 GitHub [@Aye450147650](https://github.com/Aye450147650) 联系作者取得书面授权；未授权的商业使用视为侵权
+**2）素材与品牌 = 保留所有权利**，全文见 [LICENSE-ASSETS.md](LICENSE-ASSETS.md)。美术模型与贴图、赛道与关卡数据、道具参数、音效、`preview.png` 与宣传素材，以及「弧光竞速」「Arc Run」名称与标识，**不随 MIT 授权**，一律禁止商业使用：不能卖、不能挂广告 / 内购 / 打赏，不能换皮改名上架任何平台（微信小游戏、抖音小游戏、App Store、Steam、itch.io 付费页等），也不能用于商业产品或付费培训。
 
-**这不是 OSI 认可的开源许可。** 源码公开（source-available）是为了学习和交流，不等于开源，商业使用仍被明确禁止。仓库内内联的 Three.js 依其自身 MIT 许可使用，版权归 Three.js authors，本协议不改变该部分的许可。
+**要商用（含发行、上架、宣发合作）**：请先通过 GitHub [@Aye450147650](https://github.com/Aye450147650) 联系作者取得书面授权。
+
+一句话：**代码随你学、随你改；这套画面和这个名字，不经授权不能拿去赚钱。** 仓库内内联的 Three.js 依其自身 MIT 许可使用，版权归 Three.js authors。
