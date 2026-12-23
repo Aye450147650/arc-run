@@ -4,9 +4,9 @@
 [![素材与品牌：保留所有权利](https://img.shields.io/badge/assets-No%20Commercial-red.svg)](LICENSE-ASSETS.md)
 [![在线试玩](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%8E%A9-GitHub%20Pages-blue.svg)](https://aye450147650.github.io/arc-run/)
 [![基础检查](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml)
-[![最新版本](https://img.shields.io/badge/release-v1.1.0-orange.svg)](https://github.com/Aye450147650/arc-run/releases)
+[![最新版本](https://img.shields.io/badge/release-v1.2.0-orange.svg)](https://github.com/Aye450147650/arc-run/releases)
 
-微信小游戏 · 3D 赛车竞速。最近更新：**v1.1.0 网页试玩换成 3D 立体互动版（2026-12-19）**。
+微信小游戏 · 3D 赛车竞速。最近更新：**v1.2.0 车手成长、车库改装、多模式与多赛道（2026-12-23）**。
 
 **在线试玩：** https://aye450147650.github.io/arc-run/ （网页版，手机和电脑浏览器都能开，不上服务器也能跑，点开就是 3D 版）
 
@@ -102,6 +102,7 @@ docker run -p 3000:3000 -v arcdata:/data arc-run-relay
 
 - [x] v1.0.0：3D 立体互动版、道具系统、周榜中继服务、Pages 在线试玩、发布包
 - [x] v1.1.0：网页试玩页换成 3D 立体互动版，试玩与微信版表现统一
+- [x] v1.2.0：网页试玩更新为车手成长 + 车库改装 + 多模式 + 多赛道版本（构建 v1223v12）
 - [x] 许可证拆分：代码逻辑 MIT 开源，游戏素材与品牌保留所有权利（禁止商用）
 - [x] 仓库基础设施：Issue / PR 模板、CI 基础检查、依赖更新、联机协议文档、安全与贡献说明
 - [ ] 联机字段的自检脚本：把 `relay.mjs` 与客户端用的字段列表抽出来对比，改一端漏另一端时直接报错
@@ -124,6 +125,7 @@ docker run -p 3000:3000 -v arcdata:/data arc-run-relay
 
 完整版本记录见 [CHANGELOG.md](CHANGELOG.md)，历史版本不会删除。最近几版：
 
+- 2026-12-23 v1.2.0：网页试玩更新为车手成长、车库改装（引擎 / 悬挂 / 轮胎 / 镀膜 / 涂装 / 宽体）、休闲生存与幽灵挑战等模式、珠江等新赛道
 - 2026-12-19 v1.1.0：网页试玩换成 3D 立体互动版；许可证拆分为「代码 MIT + 素材与品牌保留（禁止商用）」
 - 2026-12-18 v1.0.0 立体互动版：3D 视角、道具系统、城市赛道、周榜中继服务；补充网页试玩与发布包
 - 2026-12-17 赛事版 / 道具版 / 超载版：赛事节奏、道具与超载模式试验
