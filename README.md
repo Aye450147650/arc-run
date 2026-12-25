@@ -6,6 +6,8 @@
 [![基础检查](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml)
 [![最新版本](https://img.shields.io/badge/release-v1.2.0-orange.svg)](https://github.com/Aye450147650/arc-run/releases)
 [![试玩次数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Farcrun-byaye%2Fplay&query=%24.value&label=%E8%AF%95%E7%8E%A9%E6%AC%A1%E6%95%B0&color=orange)](https://abacus.jasoncameron.dev/get/arcrun-byaye/play)
+[![从知乎来](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Farcrun-byaye%2Fsrc-zhihu&query=%24.value&label=%E4%BB%8E%E7%9F%A5%E4%B9%8E%E6%9D%A5&color=blue)](https://abacus.jasoncameron.dev/get/arcrun-byaye/src-zhihu)
+[![直接打开](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Farcrun-byaye%2Fsrc-direct&query=%24.value&label=%E7%9B%B4%E6%8E%A5%E6%89%93%E5%BC%80&color=lightgrey)](https://abacus.jasoncameron.dev/get/arcrun-byaye/src-direct)
 
 微信小游戏 · 3D 赛车竞速。最近更新：**v1.2.0 车手成长、车库改装、多模式与多赛道（2026-12-23）**。
 
