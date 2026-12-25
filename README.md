@@ -5,6 +5,7 @@
 [![在线试玩](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%8E%A9-GitHub%20Pages-blue.svg)](https://aye450147650.github.io/arc-run/)
 [![基础检查](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml)
 [![最新版本](https://img.shields.io/badge/release-v1.2.0-orange.svg)](https://github.com/Aye450147650/arc-run/releases)
+[![试玩次数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Farcrun-byaye%2Fplay&query=%24.value&label=%E8%AF%95%E7%8E%A9%E6%AC%A1%E6%95%B0&color=orange)](https://abacus.jasoncameron.dev/get/arcrun-byaye/play)
 
 微信小游戏 · 3D 赛车竞速。最近更新：**v1.2.0 车手成长、车库改装、多模式与多赛道（2026-12-23）**。
 
@@ -12,7 +13,7 @@
 
 > **👉 [点这里直接开玩](https://aye450147650.github.io/arc-run/)** —— 电脑和手机浏览器都能开，不用下载、不用安装，点开就是 3D 版。
 >
-> 玩完觉得有意思，麻烦点个 ⭐ **Star**；这是我能判断「真的有人在玩」的唯一信号。玩出 bug、觉得手感不对、想要什么车或赛道，直接开个 [Issue](https://github.com/Aye450147650/arc-run/issues/new/choose) 骂我，我会改。
+> 玩完觉得有意思，麻烦点个 ⭐ **Star**；这是我能判断「真的有人在玩」的唯一信号；试玩页打开次数现在也会自动统计（见上方徽章）。玩出 bug、觉得手感不对、想要什么车或赛道，直接开个 [Issue](https://github.com/Aye450147650/arc-run/issues/new/choose) 骂我，我会改。
 
 ![试玩截图](preview.png)
 
