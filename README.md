@@ -5,17 +5,19 @@
 [![在线试玩](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%8E%A9-GitHub%20Pages-blue.svg)](https://aye450147650.github.io/arc-run/)
 [![基础检查](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml)
 [![最新版本](https://img.shields.io/badge/release-v1.2.0-orange.svg)](https://github.com/Aye450147650/arc-run/releases)
-[![试玩次数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Farcrun-byaye%2Fplay&query=%24.value&label=%E8%AF%95%E7%8E%A9%E6%AC%A1%E6%95%B0&color=orange)](https://abacus.jasoncameron.dev/get/arcrun-byaye/play)
+[![打开会话](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Farcrun-byaye%2Fplay&query=%24.value&label=%E6%89%93%E5%BC%80%E4%BC%9A%E8%AF%9D&color=orange)](https://abacus.jasoncameron.dev/get/arcrun-byaye/play)
 [![从知乎来](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Farcrun-byaye%2Fsrc-zhihu&query=%24.value&label=%E4%BB%8E%E7%9F%A5%E4%B9%8E%E6%9D%A5&color=blue)](https://abacus.jasoncameron.dev/get/arcrun-byaye/src-zhihu)
 [![直接打开](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Farcrun-byaye%2Fsrc-direct&query=%24.value&label=%E7%9B%B4%E6%8E%A5%E6%89%93%E5%BC%80&color=lightgrey)](https://abacus.jasoncameron.dev/get/arcrun-byaye/src-direct)
 
-微信小游戏 · 3D 赛车竞速。最近更新：**v1.2.0 车手成长、车库改装、多模式与多赛道（2026-12-23）**。
+微信小游戏 · 3D 赛车竞速。最近更新：**v1.2.0 车手成长、车库改装、多模式与多赛道（2026-12-23）**；2026-12-30 已同步开发者提供的更新网页版，保留历史访问统计。
 
 **在线试玩：** https://aye450147650.github.io/arc-run/ （网页版，手机和电脑浏览器都能开，不上服务器也能跑，点开就是 3D 版）
 
+**联机备用入口（腾讯云托管正式试玩版）：** [直接进入赛车房间入口](https://arcrun-d7gmzxpgeaa595b6e-1493666497.tcloudbaseapp.com/play/)。如果 GitHub Pages 联机服务握手失败，可使用此官方游戏试玩入口；两个网页端的服务来源限制可能不同。
+
 > **👉 [点这里直接开玩](https://aye450147650.github.io/arc-run/)** —— 不下载、不注册，电脑和手机浏览器点开就能跑，3 秒进游戏。
 >
-> 玩完觉得有意思，麻烦点个 ⭐ **Star**；这是我能判断「真的有人在玩」的唯一信号；试玩页打开次数现在也会自动统计（见上方徽章）。玩出 bug、觉得手感不对、想要什么车或赛道，直接开个 [Issue](https://github.com/Aye450147650/arc-run/issues/new/choose) 骂我，我会改。
+> 玩完觉得有意思，麻烦点个 ⭐ **Star**；欢迎收藏；上方统计的是页面会话次数（可能包含重复与测试），不是去重玩家或完赛人数。玩出 bug、觉得手感不对、想要什么车或赛道，直接开个 [Issue](https://github.com/Aye450147650/arc-run/issues/new/choose) 骂我，我会改。
 
 ![试玩截图](preview.png)
 
