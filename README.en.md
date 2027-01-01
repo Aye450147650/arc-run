@@ -24,7 +24,7 @@ This skips an external HTML file that the default server expects outside the che
 node scripts/relay-smoke.mjs
 ```
 
-The test checks HTTP health, creates a room, joins it from a second socket and verifies that both sockets receive the start event. It does not test race results or change the endpoints in the browser builds. See [protocol examples and PowerShell commands](docs/PROTOCOL.md).
+The test checks HTTP health, creates a room, joins it from a second socket and verifies that both sockets receive the start event. For a local results check, run `node scripts/relay-smoke.mjs --finish`. Two simulated drivers finish track 0 in 48 and 49 seconds. The test checks both times and ranks, takes about 54 seconds and times out after 70 seconds. Neither mode tests browser rendering or hosted gameplay. See [protocol examples and PowerShell commands](docs/PROTOCOL.md).
 
 ## Contribute
 
