@@ -25,7 +25,13 @@ node .\relay.mjs
 node scripts/relay-smoke.mjs
 ```
 
-预期输出包含 `ARC relay 8`、`host start` 和 `enter start`。两条 start 顺序可变。测试只连接本机，六秒内未收到两个开赛事件则失败。未覆盖驾驶、冲线和结算。用 Ctrl+C 停止服务。
+预期输出包含 `ARC relay 8`、`host start` 和 `enter start`。两条 start 顺序可变。测试只连接本机，六秒内未收到两个开赛事件则失败。默认检查到开赛即止。保持本机中继运行，另开终端可选测冲线与结算：
+
+```bash
+node scripts/relay-smoke.mjs --finish
+```
+
+该模式只向本机发送模拟数据。赛道 0 长度为 6224，两个客户端每 250 毫秒发送一次 state，分别在 48 秒和 49 秒发送 finish。等待双方收到 result 并核对 time 和 rank。预期出现 `host 48 1` 和 `enter 49 2`，顺序不限。含倒计时约需 54 秒，70 秒超时。此测试不覆盖游戏画面、结算弹窗或线上服务。用 Ctrl+C 停止中继。
 
 ## 接口 / Endpoints
 
