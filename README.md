@@ -1,9 +1,10 @@
 # 弧光竞速（arc-run）
 
+[English developer guide](README.en.md)
+
 [![代码许可：MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
 [![素材与品牌：保留所有权利](https://img.shields.io/badge/assets-No%20Commercial-red.svg)](LICENSE-ASSETS.md)
 [![在线试玩](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%8E%A9-GitHub%20Pages-blue.svg)](https://aye450147650.github.io/arc-run/)
-[![基础检查](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Aye450147650/arc-run/actions/workflows/ci.yml)
 [![最新版本](https://img.shields.io/badge/release-v1.2.0-orange.svg)](https://github.com/Aye450147650/arc-run/releases)
 [![打开会话](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Farcrun-byaye%2Fplay&query=%24.value&label=%E6%89%93%E5%BC%80%E4%BC%9A%E8%AF%9D&color=orange)](https://abacus.jasoncameron.dev/get/arcrun-byaye/play)
 [![从知乎来](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Farcrun-byaye%2Fsrc-zhihu&query=%24.value&label=%E4%BB%8E%E7%9F%A5%E4%B9%8E%E6%9D%A5&color=blue)](https://abacus.jasoncameron.dev/get/arcrun-byaye/src-zhihu)
@@ -70,7 +71,7 @@
 | `CHANGELOG.md` | 版本更新记录（按版本倒序，历史记录保留） |
 | `CONTRIBUTING.md` | 怎么提 Issue / PR、本地怎么跑、代码约束 |
 | `SECURITY.md` | 安全问题私下报告方式与范围 |
-| `.github/` | Issue 模板、PR 模板、CI 与依赖更新配置 |
+
 
 ## 本地运行
 
@@ -86,20 +87,20 @@
 ## 周榜服务（可选）
 
 ```bash
-node relay.mjs            # 默认监听 127.0.0.1:5174
-node relay.mjs --lan      # 额外监听 0.0.0.0，并打印局域网地址，方便手机连
+ARC_RELAY_ONLY=1 node relay.mjs  # Bash，默认仅本机 5174 端口
+curl -fsS http://127.0.0.1:5174/health  # 在另一个终端检查
 ```
 
 容器方式：
 
 ```bash
 docker build -t arc-run-relay .
-docker run -p 3000:3000 -v arcdata:/data arc-run-relay
+docker run -p 127.0.0.1:3000:3000 -v arcdata:/data arc-run-relay
 ```
 
 镜像内已设好 `ARC_RELAY_ONLY=1`、`ARC_PORT=3000`、`ARC_WEEKLY_FILE=/data/weekly.json`；想让周榜活过容器重建，记得挂 `/data`。
 
-端口、来源白名单、存档路径全部走环境变量，完整清单见 [docs/PROTOCOL.md](docs/PROTOCOL.md)。不配这个服务也能玩单机，只是没有联机和周榜。
+Windows PowerShell 启动方法、双客户端测试及常用环境变量见 [docs/PROTOCOL.md](docs/PROTOCOL.md)。不配这个服务也能玩单机，只是没有联机和周榜。
 
 ## 路线图
 
@@ -109,7 +110,7 @@ docker run -p 3000:3000 -v arcdata:/data arc-run-relay
 - [x] v1.1.0：网页试玩页换成 3D 立体互动版，试玩与微信版表现统一
 - [x] v1.2.0：网页试玩更新为车手成长 + 车库改装 + 多模式 + 多赛道版本（构建 v1223v12）
 - [x] 许可证拆分：代码逻辑 MIT 开源，游戏素材与品牌保留所有权利（禁止商用）
-- [x] 仓库基础设施：Issue / PR 模板、CI 基础检查、依赖更新、联机协议文档、安全与贡献说明
+- [x] 联机协议文档、双客户端开赛测试、安全与贡献说明
 - [ ] 联机字段的自检脚本：把 `relay.mjs` 与客户端用的字段列表抽出来对比，改一端漏另一端时直接报错
 - [ ] 玩法参数外置：赛道与道具参数从源码里挪成可编辑的配置，减少改数值就要碰 1.8MB 大文件的情况
 - [ ] 回归清单脚本化：把所有赛道 / 道具组合的最小可跑路径列成清单，配合自动截图做通过性检查
